@@ -1,7 +1,6 @@
 -- PROJECT 2: LIBRARY MANAGEMENT DATABASE SYSTEM
--- Beginner-friendly MySQL project
--- Database: library_database
 
+-- Database: library_database
 CREATE DATABASE IF NOT EXISTS library_database;
 USE library_database;
 
