@@ -1,6 +1,6 @@
 # Library Management Database System – Project 2
 
-A beginner-level relational database project built with MySQL and MySQL Workbench.
+Relational database project built with MySQL and MySQL Workbench.
 
 ## Project overview
 This project manages library books, users, and book issue/return transactions. It demonstrates table relationships, sample data, SQL queries, and JOIN operations.
